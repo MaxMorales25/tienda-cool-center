@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Protector Solar Facial Toque Seco FPS 50+">
+  <defs>
+    <linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EBF3F0"/>
+      <stop offset="100%" stop-color="#F7F1EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g3)"/>
+  <circle cx="200" cy="138" r="88" fill="#FFFFFF" opacity="0.55"/>
+  
+        <!-- Frasco gotero / crema minimalista -->
+        <rect x="165" y="92" width="70" height="108" rx="18" fill="#FFFFFF" stroke="#3A6B5C" stroke-width="3"/>
+        <rect x="180" y="62" width="40" height="30" rx="6" fill="#3A6B5C"/>
+        <rect x="193" y="42" width="14" height="22" rx="7" fill="#D49A79"/>
+        <rect x="177" y="122" width="46" height="44" rx="6" fill="#EBF3F0"/>
+        <circle cx="200" cy="144" r="10" fill="#D49A79" opacity="0.85"/>
+        <path d="M122 175 C110 140, 138 118, 152 146 C140 158, 132 168, 122 175 Z" fill="#3A6B5C" opacity="0.22"/>
+        <path d="M278 175 C290 140, 262 118, 248 146 C260 158, 268 168, 278 175 Z" fill="#D49A79" opacity="0.28"/>
+        
+  <text x="200" y="238" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#222826">Protector Solar Facial Toque</text>
+  <text x="200" y="257" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600" fill="#5C6663">Seco FPS 50+</text>
+  <text x="200" y="278" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" fill="#3A6B5C" letter-spacing="0.5">50 ml · CC-BEL-003</text>
+</svg>

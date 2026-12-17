@@ -1,0 +1,11 @@
+/* =========================================================
+   COOL CENTER - HOJA DE ESTILOS PRINCIPAL (REACT)
+   Importar una sola vez en src/main.jsx o src/App.jsx
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+@import './variables.css';
+@import './global.css';
+@import './layout.css';
+@import './catalogo.css';
+@import './carrito-formularios.css';

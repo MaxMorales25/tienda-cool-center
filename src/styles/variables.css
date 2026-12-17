@@ -1,0 +1,44 @@
+:root {
+  /* Paleta de marca: Belleza, Cuidado Personal y Suplementos */
+  --cc-primary: #3A6B5C;        /* Verde salvia profundo */
+  --cc-primary-hover: #2C5448;
+  --cc-primary-soft: #EBF3F0;
+  --cc-accent: #D49A79;         /* Terracota arena */
+  --cc-accent-soft: #FBF2EC;
+
+  /* Superficies y texto */
+  --cc-bg: #FAF9F6;             /* Blanco cálido */
+  --cc-surface: #FFFFFF;
+  --cc-border: #E5E9E7;
+  --cc-text: #222826;           /* Gris carbón */
+  --cc-text-muted: #5C6663;
+
+  /* Estados de validación */
+  --cc-success: #2E7D32;
+  --cc-success-bg: #E8F5E9;
+  --cc-error: #C62828;
+  --cc-error-bg: #FFEBEE;
+  --cc-warning: #ED6C02;
+
+  /* Tipografía */
+  --cc-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --cc-font-serif: 'Playfair Display', Georgia, serif;
+
+  /* Geometría y profundidad */
+  --cc-radius-sm: 8px;
+  --cc-radius-md: 14px;
+  --cc-radius-lg: 20px;
+  --cc-radius-pill: 999px;
+  --cc-shadow-sm: 0 2px 8px rgba(34, 40, 38, 0.05);
+  --cc-shadow-md: 0 8px 24px rgba(34, 40, 38, 0.08);
+  --cc-shadow-lg: 0 18px 40px rgba(34, 40, 38, 0.14);
+
+  /* Layout y transiciones */
+  --cc-max-width: 1220px;
+  --cc-transition: 0.2s ease;
+
+  /* Personalización automática para react-toastify / Toastify */
+  --toastify-color-success: var(--cc-primary);
+  --toastify-color-error: var(--cc-error);
+  --toastify-font-family: var(--cc-font-sans);
+}
